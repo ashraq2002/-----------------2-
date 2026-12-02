@@ -1,0 +1,6 @@
+{
+  "name": "Botanical Flow Carousel",
+  "description": "An interactive, fluid 3D floral card carousel with smooth transitions, touch gestures, and ethereal aesthetic floral compositions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
